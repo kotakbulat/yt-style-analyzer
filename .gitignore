@@ -1,0 +1,11 @@
+.venv/
+data/sheets_bundle.zip
+data/sheets/
+data/corpus.db*
+data/transcripts/
+data/generated_srt/
+data/vlm_outputs/
+__pycache__/
+*.pyc
+.env*
+.DS_Store
